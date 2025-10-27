@@ -21,12 +21,14 @@ The customer dataset for Pig E. Bank was provided by _CareerFoundry_ as part of 
 
 ## Analysis
 All analyses were performed in Excel and are available in the following file:
-[Pig E. Bank - Data Mining Analysis](<Pig_E_Bank_Data_Mining>)
+
+[Pig E. Bank - Data Mining Analysis](<Pig_E_Bank_Data_Mining.xlsx>)
 
 **_Note:_**
 _The Excel file is included in this repository.
 However, due to Githubs's file preview limitations, it cannot be viewed directly in the browser. 
-For convenience, it can also be accessed and viewed on **Google Drive:** 
+For convenience, it can also be accessed and viewed on **Google Drive:**
+
 [View on Google Drive](https://docs.google.com/spreadsheets/d/1-QshIPj5PWMbTvd0zqbMvoMVLa_eQYeR/edit?usp=sharing&ouid=103520852549061167495&rtpof=true&sd=true)
 
 
